@@ -30,7 +30,6 @@ const App = () => {
             2nd is wrong bcz this is fucntion calling and instead runs the function
             3rd is correct bcz in this arrow fucniton is involved which is a wrapper of another fucniton inside it, the arrow fucntion is the one being invoked
               so to the event handler passed to arrow fucntion is later passed to the functioned wrapped inside it.
-        
       */}
       <form onSubmit={(e) => {submitHandler(e)}}>    
         
