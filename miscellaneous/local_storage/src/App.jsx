@@ -24,7 +24,7 @@ const App = () => {
         }} value={name} type="text" placeholder='Enter name here' className='bg-gray-50 h-10 px-3 rounded'/>
         <button className='bg-green-500 m-2 px-3 py-2 rounded'>Submit</button>
       </form>
-      
+      <button>Get localStorage</button>
     </div>
   )
 }
