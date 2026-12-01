@@ -10,14 +10,12 @@ const App = () => {
 
   useEffect(function () {
     clickHandler()
-
-  })
+  },[])
 
   const clickHandler = async () => {
     let value = await axios.get('https://picsum.photos/v2/list?page=2&limit=100')
     setimlist(value.data)
     console.log(imlist)
-
   }
 
   return (
