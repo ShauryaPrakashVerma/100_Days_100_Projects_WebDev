@@ -1,4 +1,4 @@
-import React, { use, useState } from 'react'
+import React, { use, useEffect, useState } from 'react'
 import axios from 'axios'
 
 const App = () => {
@@ -8,10 +8,16 @@ const App = () => {
 
   const [imlist, setimlist] = useState([])
 
+  useEffect(function () {
+    clickHandler()
+
+  })
+
   const clickHandler = async () => {
     let value = await axios.get('https://picsum.photos/v2/list?page=2&limit=100')
     setimlist(value.data)
     console.log(imlist)
+
   }
 
   return (
