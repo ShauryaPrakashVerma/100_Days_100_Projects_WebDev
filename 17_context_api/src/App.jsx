@@ -1,22 +1,20 @@
-import React, { useState } from 'react'
-import Navbar from './Navbar'
+import React, { useState } from "react";
+import Navbar from "./Navbar";
 
 const App = () => {
+  const [theme, settheme] = useState("white");
 
-  const [theme, settheme] = useState("green")
-
-  const changeTheme = (theme)=> {
-    settheme(theme)
-    console.log('value in app.jsx of theme is',theme)
-  }
+  const changeTheme = (theme) => {
+    settheme(theme);
+    console.log("value in app.jsx of theme is", theme);
+  };
 
   return (
-    <div>
+    <div className='h-screen w-full bg-black p-10'>
       <Navbar theme={theme} changeTheme={changeTheme} />
-      <div className='text-white'>Hello Ji</div>
+      <div className="h-100 w-100" style={{background:theme}}></div>
     </div>
+  );
+};
 
-  )
-}
-
-export default App
+export default App;

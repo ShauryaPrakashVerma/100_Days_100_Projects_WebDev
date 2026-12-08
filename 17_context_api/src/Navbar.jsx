@@ -16,7 +16,7 @@ const Navbar = (props) => {
     }
 
   return (
-      <div className='h-screen w-full bg-black p-10'>
+      <div>
           <form onSubmit={(e) => {
               submitHandler(e)
           }}>
