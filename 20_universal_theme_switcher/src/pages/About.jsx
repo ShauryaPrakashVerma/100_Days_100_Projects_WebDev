@@ -1,18 +1,21 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
+import {ThemeDataContext} from "../context/ThemeContext";
 
 const Careers = () => {
+  const {globalTheme, setGlobalTheme} = useContext(ThemeDataContext);
   const [theme, settheme] = useState("green");
   return (
     <div>
       <p className="text-white">About</p>
-      <div className="h-100 w-100" style={{ background: theme }}></div>
+      <div className="h-100 w-100" style={{ background: globalTheme }}></div>
       <button
         onClick={() => {
+          console.log(globalTheme);
           console.log("Change theme");
-          if (theme === "red") {
-            settheme("yellow");
+          if (globalTheme === "red") {
+            setGlobalTheme("yellow");
           } else {
-            settheme("red");
+            setGlobalTheme("red");
           }
         }}
         className="bg-green-500 px-2 rounded active:cursor-pointer active:bg-green-800"
