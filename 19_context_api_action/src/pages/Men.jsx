@@ -3,7 +3,6 @@ import { DataContextProvider } from "../context/DataContext";
 
 const Men = () => {
   const { data, loading } = useContext(DataContextProvider);
-  console.log("Men render ->", { loading, data });
 
   if (loading) {
     return <p className="p-6">Loading...</p>;
@@ -12,7 +11,7 @@ const Men = () => {
   return (
     <div className="flex flex-col gap-5 justify-center items-center p-4">
       <h2 className="text-3xl font-serif">Men's Collection</h2>
-      <div className="flex flex-wrap justify-between items-start gap-4">
+      <div className="flex flex-wrap justify-center-safe items-start gap-4">
         {data.map((item) => (
           <div
             key={item.id}
