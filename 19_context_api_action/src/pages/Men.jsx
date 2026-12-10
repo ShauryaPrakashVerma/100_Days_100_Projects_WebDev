@@ -8,10 +8,6 @@ const Men = () => {
   
   useEffect(() => {
     console.log(data)
-  
-    // return () => {
-    //   second
-    // }
   }, [])
   
 

@@ -1,9 +1,14 @@
-import React from 'react'
+import React, { useContext, useEffect } from 'react'
+import { DataContextProvider } from '../context/DataContext'
 
 const Women = () => {
-  return (
-    <div>Women</div>
-  )
-}
+  const { data, loading } = useContext(DataContextProvider);
 
-export default Women
+  useEffect(() => {
+    console.log(data);
+  }, []);
+
+  return <div>Women</div>;
+};
+
+export default Women;
