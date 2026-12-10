@@ -5,7 +5,7 @@ export const ThemeContextProvider = createContext(null)
 const ThemeContext = (props) => {
 
 
-    const [theme, setTheme] = useState(second)
+    const [theme, setTheme] = useState('light')
     return (
         <ThemeContextProvider.Provider value={{theme, setTheme}}>
             {props.children}
