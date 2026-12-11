@@ -5,7 +5,11 @@ const Men = () => {
   const { data, loading } = useContext(DataContextProvider);
 
   if (loading) {
-    return <p className="p-6">Loading...</p>;
+    return (
+      <div className="flex justify-center items-center h-64">
+        <div className="h-12 w-12 rounded-full border-4 border-gray-300 border-t-green-500 animate-spin"/>
+      </div>
+    );
   }
 
   return (
