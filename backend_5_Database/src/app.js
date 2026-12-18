@@ -29,4 +29,14 @@ app.delete("/notes/:index", (req, res) => {
   });
 });
 
+// patch to update partial info
+app.patch("/notes/:index", (req, res) => {
+  
+  notes[req.params.index].description = req.params.description
+
+  res.status(200).json({
+    message: "Notes updated successfully"
+  })
+})
+
 module.exports = app;
